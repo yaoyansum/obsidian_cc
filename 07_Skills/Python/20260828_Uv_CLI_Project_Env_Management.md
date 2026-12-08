@@ -538,6 +538,11 @@ Developer: Reload Window
 
 
 uv pip install ipykernel 
+
+
+
+# "$env:POSH_THEMES_PATH/amro.omp.json"
+
 ````bash
 function uv_venv {
 
