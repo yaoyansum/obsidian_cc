@@ -467,15 +467,15 @@ uv cache dir && uv pip check && uv tree --outdated
 
 ## 10. 与 conda / pip / poetry 对照
 
-| 需求 | conda | pip/poetry | uv |
-|------|-------|------------|----|
-| 装 Python | `conda create -n env python=3.12` | `pyenv install 3.12` | `uv python install 3.12` |
-| 建环境 | `conda create -n lake` | `python -m venv .venv` | `uv venv` |
-| 装包 | `conda install numpy` | `pip install numpy` / `poetry add numpy` | `uv add numpy` / `uv pip install numpy` |
-| 锁定 | `conda env export` | `pip freeze` / `poetry.lock` | `uv lock` → `uv.lock` |
-| 复现 | `conda env create -f env.yml` | `pip install -r req.txt` | `uv sync --frozen` |
-| 运行 | `conda activate lake` | `source .venv/bin/activate` | `uv run python ...`（免激活）|
-| 全局工具 | `conda install -n base` | `pipx install` | `uv tool install` |
+| 需求       | conda                             | pip/poetry                               | uv                                      |
+| -------- | --------------------------------- | ---------------------------------------- | --------------------------------------- |
+| 装 Python | `conda create -n env python=3.12` | `pyenv install 3.12`                     | `uv python install 3.12`                |
+| 建环境      | `conda create -n lake`            | `python -m venv .venv`                   | `uv venv`                               |
+| 装包       | `conda install numpy`             | `pip install numpy` / `poetry add numpy` | `uv add numpy` / `uv pip install numpy` |
+| 锁定       | `conda env export`                | `pip freeze` / `poetry.lock`             | `uv lock` → `uv.lock`                   |
+| 复现       | `conda env create -f env.yml`     | `pip install -r req.txt`                 | `uv sync --frozen`                      |
+| 运行       | `conda activate lake`             | `source .venv/bin/activate`              | `uv run python ...`（免激活）                |
+| 全局工具     | `conda install -n base`           | `pipx install`                           | `uv tool install`                       |
 
 > 建议：新项目直接用 `uv`；旧 conda 项目可渐进迁移（`uv pip` 兼容期），最终统一 `pyproject.toml + uv.lock`。
 
@@ -538,3 +538,41 @@ Developer: Reload Window
 
 
 uv pip install ipykernel 
+````bash
+function uv_venv {
+
+    param([string]$name = 'list')
+
+    $root = 'D:\uv_venv'
+
+    if ($name -eq 'list') {
+
+        $envs = @(Get-ChildItem -LiteralPath $root -Directory | Where-Object {
+
+            Test-Path -LiteralPath (Join-Path $_.FullName 'Scripts\Activate.ps1')
+
+        })
+
+        Write-Host "环境数量：$($envs.Count)"
+
+        $envs | ForEach-Object { Write-Host $_.Name }
+
+    } else {
+
+        $env = Get-ChildItem -LiteralPath $root -Directory | Where-Object { $_.Name -eq $name } | Select-Object -First 1
+
+        $activate = if ($env) { Join-Path $env.FullName 'Scripts\Activate.ps1' }
+
+        if ($activate -and (Test-Path -LiteralPath $activate)) {
+
+            . $activate
+
+        } else {
+
+            Write-Host "找不到环境：$name"
+
+        }
+
+    }
+
+}
