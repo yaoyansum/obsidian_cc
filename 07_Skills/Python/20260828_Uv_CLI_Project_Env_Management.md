@@ -541,7 +541,7 @@ uv pip install ipykernel
 
 
 
-# "$env:POSH_THEMES_PATH/amro.omp.json"
+# Edit [Microsoft.PowerShell_profile.ps1]
 
 ````bash
 function uv_venv {
