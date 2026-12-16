@@ -2,8 +2,7 @@
   "customOrder": {
     "/": {
       "children": [
-        "11实验测量",
-        "未命名",
+        "Rust",
         "100_Code",
         "07_Skills",
         "00_Index",
@@ -246,14 +245,9 @@
     },
     "07_Skills/服务器": {
       "children": [
-        "07_Skills/服务器/99_Raw_Data",
         "07_Skills/服务器/assets",
         "07_Skills/服务器/服务器使用.md"
       ],
-      "sortOrder": "custom"
-    },
-    "07_Skills/服务器/99_Raw_Data": {
-      "children": [],
       "sortOrder": "custom"
     },
     "07_Skills/服务器/assets": {
@@ -309,6 +303,7 @@
     },
     "07_Skills/Git": {
       "children": [
+        "07_Skills/Git/20261216_Rust.md",
         "07_Skills/Git/assets",
         "07_Skills/Git/20260915git冲突解决.md",
         "07_Skills/Git/20260828_GitHub_CLI_Gh_Usage.md",
@@ -459,10 +454,6 @@
       ],
       "sortOrder": "custom"
     },
-    "11实验测量": {
-      "children": [],
-      "sortOrder": "custom"
-    },
     "99_Raw_Data": {
       "children": [
         "99_Raw_Data/2024云平台使用说明.pdf",
@@ -485,7 +476,7 @@
       ],
       "sortOrder": "custom"
     },
-    "未命名": {
+    "Rust": {
       "children": [],
       "sortOrder": "custom"
     }
