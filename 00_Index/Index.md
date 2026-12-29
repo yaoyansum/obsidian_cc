@@ -42,7 +42,7 @@ last_updated: 2026-12-29
 
 **碳库与变化机制**
 
-- [[04_Knowledge_Base/Lake_Carbon/20261229_Aquatic_Chemistry_Carbonate_System.md|碳酸盐体系：碱度、pH 与 DIC]]：形态分配、开闭体系与 CO₂ 分压估算。
+- [[09.20261229_Aquatic_Chemistry_Carbonate_System|碳酸盐体系：碱度、pH 与 DIC]]：形态分配、开闭体系与 CO₂ 分压估算。
 - [[04_Knowledge_Base/Lake_Carbon/01.20260504.湖泊DIC研究总结.md|DIC：研究进展与方法]]
 - [[04_Knowledge_Base/Lake_Carbon/02.20260429.湖泊溶解有机碳（DOC）研究综述.md|DOC：概念与研究综述]]
 - [[04_Knowledge_Base/Lake_Carbon/05.20260527.global_lake_doc_review.md|DOC：全球湖泊研究综述]]
@@ -51,6 +51,8 @@ last_updated: 2026-12-29
 - [[04_Knowledge_Base/Lake_Carbon/06.20260602.湖泊POC遥感反演方法_基于分类视角的文献综述.md|POC：分类视角下的遥感反演方法]]
 
 **碳循环过程与计算**
+
+- [[10.20261229_Aquatic_Chemistry_Lake_Processes|Aquatic Chemistry：湖泊水化学重点理论]]：氧化还原、气–水交换、颗粒界面、光化学与质量平衡。
 
 - [[04_Knowledge_Base/Lake_Carbon/03.20260507.内陆水体活性管道模型——Cole2007与Tranvik2009综述.md|内陆水体活性管道：Cole 与 Tranvik 综述]]
 - [[04_Knowledge_Base/Lake_Carbon/08.20261228.湖泊碳埋藏.md|有机碳沉降、埋藏速率与储量计算]]

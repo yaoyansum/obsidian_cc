@@ -157,45 +157,9 @@ Obsidian Vault/
 
 ## 文件命名规范
 
-### 通用规则
+新建 Markdown 页面采用 `序号.YYYYMMDD_英文主题名.md`，例如 `10.20261229_Aquatic_Chemistry_Lake_Processes.md`。序号取目标文件夹现有文件最大数字序号加一，不足两位补零；日期使用创建当天实际日期；英文主题中的单词用下划线分隔。
 
-- 页面文件名优先使用英文，便于跨工具检索和长期维护。
-- 推荐格式：`Topic-Name.md` 或 `Topic_Name.md`，同一知识库内保持一致。
-- 不要使用过长文件名。
-- 不要在文件名中使用特殊符号，如 `:`, `?`, `*`, `|`, `"`, `<`, `>`。
-- 日期使用 `YYYY-MM-DD` 格式。
-
-### 推荐命名示例
-
-```text
-DIC.md
-DOC.md
-Lake_Carbon_Cycle.md
-Runoff_Dilution.md
-Evaporation_Concentration.md
-GLM_AED.md
-Feature_Distillation.md
-xarray_FillValue_Error.md
-CMIP6_Point_Extraction.md
-Lake_DOC_Paper.md
-```
-
-### 中文标题处理
-
-如果用户更习惯中文标题，可以采用：
-
-```text
-DIC_湖泊溶解无机碳.md
-DOC_湖泊溶解有机碳.md
-GLM_AED_湖泊水生态模型.md
-```
-
-但不建议文件名完全中文加长句，例如：
-
-```text
-不推荐：关于全球湖泊DOC浓度变化和储量估算的文献总结.md
-推荐：Global_Lake_DOC_Literature.md
-```
+`00_Index/Index.md`、`01_Log/Log.md` 和已有配置、说明文件保留固定名称。已有文件不因新规则自动重命名；如需整理，通过 Obsidian 重命名并检查链接。原始材料可保留标准来源名称，确需新命名时可使用 `序号.YYYYMMDD_来源_主题.ext`。
 
 ---
 

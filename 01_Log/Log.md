@@ -135,11 +135,18 @@
 
 ### knowledge | 整理湖泊碳酸盐体系理论
 
-- 新建 [[04_Knowledge_Base/Lake_Carbon/20261229_Aquatic_Chemistry_Carbonate_System.md|湖泊碳酸盐体系：碱度、pH 与 DIC]]，按《Aquatic Chemistry》第 3 版目录组织理论，补充淡水分压估算公式、数值算例与适用边界；已核对章节目录，未逐页核读原章。
+- 新建 [[09.20261229_Aquatic_Chemistry_Carbonate_System|湖泊碳酸盐体系：碱度、pH 与 DIC]]，按《Aquatic Chemistry》第 3 版目录组织理论，补充淡水分压估算公式、数值算例与适用边界；已核对章节目录，未逐页核读原章。
 - 将笔记加入 [[00_Index/Index.md|总索引]]，关联湖泊 DIC 研究总结和温室气体计算表。
 
 ### knowledge | 补全碳酸盐平衡算例
 
-- 在 [[04_Knowledge_Base/Lake_Carbon/20261229_Aquatic_Chemistry_Carbonate_System.md|湖泊碳酸盐体系：碱度、pH 与 DIC]] 中保留原计算公式、符号和单位，补全 pH 7.30 与 8.30 两组的碱度方程推导、代入、单位换算及回代验算。
+- 在 [[09.20261229_Aquatic_Chemistry_Carbonate_System|湖泊碳酸盐体系：碱度、pH 与 DIC]] 中保留原计算公式、符号和单位，补全 pH 7.30 与 8.30 两组的碱度方程推导、代入、单位换算及回代验算。
 - 补充总碱度公式中隐含的质子当量换算，明确 eq/L 与 mol C/L 的量纲关系及毫单位换算。
 - 补明总碱度可按 mol/L 表示，但须注明计量对象为质子当量。
+
+### knowledge | 整理《Aquatic Chemistry》其他湖泊水化学理论
+
+- 新建 [[10.20261229_Aquatic_Chemistry_Lake_Processes|湖泊水化学重点理论]]，整理七项理论的章节定位、关键公式与单位、湖泊观测判据，并复算气体通量、饱和指数和混合算例；已核对章节目录，未逐页核读原章。
+- 与碳酸盐体系笔记交叉链接，并添加到 [[00_Index/Index.md|总索引]]。
+
+## [2026-12-29] log | 更新命名说明 | 新建 Markdown 页面采用序号.日期_主题格式

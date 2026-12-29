@@ -174,7 +174,7 @@
   "settingsProvider": "claude",
   "lastSelectedChatModel": {
     "providerId": "claude",
-    "model": "haiku"
+    "model": "sonnet"
   },
   "inlineEditModel": null,
   "savedProviderModel": {

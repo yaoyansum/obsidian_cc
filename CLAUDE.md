@@ -272,466 +272,18 @@ CMIP6_Point_Extraction.md
 
 ## 5. 文件命名规范
 
-文件命名的目标不是“好看”，而是为了长期检索、跨工具兼容、避免重复和便于 LLM 判断页面用途。**本知识库所有用户自建 Markdown 页面统一加日期前缀**，包括知识页、项目页、数据说明页、写作页、模板页、日记页和临时页。
-
-核心规则：
-
-```text
-所有 Markdown 页面 = YYYYMMDD_英文主题名.md
-原始材料 = YYYYMMDD_来源_主题名.ext 或 Author_Year_Short_Title.ext
-```
-
----
-
-### 5.1 总体命名原则
-
-1. **所有用户自建 Markdown 页面都必须加日期前缀。** 日期表示该页面首次创建或首次纳入知识库的日期。
-2. **日期前缀统一使用 `YYYYMMDD`。** 例如 `20260507_Lake_DIC.md`。
-3. **日期后使用下划线 `_` 连接主题名。** 不使用空格，不使用中文标点，不使用混杂符号。
-4. **文件名主体优先使用英文。** 中文标题写在页面内部 `title` 或一级标题中，不建议放入很长的中文文件名。
-5. **文件名表达页面主题，不写成一句话摘要。** 详细解释写入正文。
-6. **同一类页面使用固定后缀。** 数据说明统一用 `_Dataset.md`，模板统一用 `_Template.md`，项目申请书统一用 `_Proposal.md`。
-7. **避免使用 `final`、`new`、`latest`、`最终版`。** 版本变化写入页面内部“修改记录”。
-8. **不要频繁重命名核心页面。** 如果必须重命名，需要同步更新 `Index.md` 和相关页面链接。
-
----
-
-### 5.2 字符规范
-
-推荐使用：
-
-```text
-A-Z, a-z, 0-9, _
-```
-
-不推荐使用：
-
-```text
-空格、中文标点、括号、冒号、问号、星号、斜杠、竖线、引号
-```
-
-禁止或尽量避免：
-
-```text
-: ? * | " < > / \
-```
-
-日期格式只使用：
-
-```text
-YYYYMMDD
-```
-
-不要混用：
-
-```text
-2026-05-07_Lake_DIC.md
-20260507.Lake_DIC.md
-2026_05_07_Lake_DIC.md
-```
-
-推荐统一为：
-
-```text
-20260507_Lake_DIC.md
-```
-
----
-
-### 5.3 各类页面命名规则
-
-#### 5.3.1 知识页
-
-适用于 `04_Knowledge_Base/` 中的长期概念、机制、理论和方法。
-
-推荐格式：
-
-```text
-YYYYMMDD_Topic.md
-YYYYMMDD_Scope_Topic.md
-```
-
-示例：
-
-```text
-20260507_DOC.md
-20260507_DIC.md
-20260507_POC.md
-20260507_Lake_Carbon_Cycle.md
-20260507_Runoff_Dilution.md
-20260507_Evaporation_Concentration.md
-20260507_Primary_Production.md
-20260507_Carbon_Storage.md
-20260507_Water_Quality_Retrieval.md
-20260507_Feature_Distillation.md
-20260507_Trend_Analysis.md
-20260507_Uncertainty_Analysis.md
-```
-
-不推荐：
-
-```text
-DIC.md
-Lake_DIC.md
-关于湖泊DIC变化机制的总结.md
-DIC_final_new.md
-```
-
-说明：虽然知识页会长期更新，但统一加日期可以清楚记录它进入知识库的时间；后续更新不改文件名前缀，只在页面内部 `last_updated` 和“修改记录”中更新。
-
----
-
-#### 5.3.2 项目页
-
-适用于 `03_Projects/Active/`、`Paused/`、`Finished/`、`Ideas/`。
-
-推荐格式：
-
-```text
-YYYYMMDD_Research_Objective.md
-YYYYMMDD_Object_Task.md
-```
-
-示例：
-
-```text
-20260507_Lake_DOC_Global_Change.md
-20260507_Lake_DIC_Global_Change.md
-20260507_Algal_Bloom_Model.md
-20260507_GLM_AED_Project.md
-20260507_CMIP6_Point_Extraction.md
-20260507_DOC_Zone_Gradient_Analysis.md
-```
-
-不推荐：
-
-```text
-我的DOC项目.md
-湖泊碳研究.md
-项目1.md
-最新项目.md
-Lake_DIC_Global_Change.md
-```
-
-项目名应能看出研究对象和任务，不使用“最新”“最终”“项目1”这类无法长期维护的名称。
-
----
-
-#### 5.3.3 数据说明页
-
-适用于 `08_Data_Documentation/`。数据说明页统一使用 `_Dataset.md` 或具体数据名。
-
-推荐格式：
-
-```text
-YYYYMMDD_Dataset_Name.md
-YYYYMMDD_Object_Dataset.md
-YYYYMMDD_Source_Dataset.md
-```
-
-示例：
-
-```text
-20260507_HydroLAKES.md
-20260507_CMIP6.md
-20260507_DOC_Dataset.md
-20260507_DIC_Dataset.md
-20260507_Remote_Sensing_Dataset.md
-20260507_Landsat_Dataset.md
-20260507_MODIS_Dataset.md
-20260507_Population_Density_Dataset.md
-```
-
-如果页面记录的是处理流程，而不是数据本身，可使用：
-
-```text
-20260507_DOC_NetCDF_Processing.md
-20260507_CMIP6_Point_Extraction_Workflow.md
-20260507_GeoTIFF_To_NetCDF_Workflow.md
-```
-
----
-
-#### 5.3.4 写作页
-
-适用于 `09_Writing/` 中的论文、基金、报告和段落库。
-
-推荐格式：
-
-```text
-YYYYMMDD_Paper_Topic.md
-YYYYMMDD_Proposal_Topic.md
-YYYYMMDD_Report_Topic.md
-YYYYMMDD_Topic_Section.md
-```
-
-示例：
-
-```text
-20260507_Lake_DOC_Paper.md
-20260507_Lake_DIC_Paper.md
-20260507_Algal_Bloom_Paper.md
-20260507_GLM_AED_Project_Proposal.md
-20260507_Lake_DIC_Discussion.md
-20260507_Lake_DOC_Methods.md
-20260507_Paragraph_Bank.md
-20260507_DIC_Mechanism_Paragraphs.md
-```
-
-不推荐：
-
-```text
-Discussion.md
-Methods.md
-修改后的讨论.md
-论文最终版.md
-Lake_DIC_Paper.md
-```
-
-原因：`Discussion.md` 和 `Methods.md` 在多个项目中很容易重名；`最终版` 会随着修改失效；未加日期会与本知识库统一规则不一致。
-
----
-
-#### 5.3.5 模板页
-
-适用于 `10_Templates/`。所有模板统一使用日期前缀和 `_Template.md` 后缀。
-
-推荐：
-
-```text
-20260507_Project_Template.md
-20260507_Knowledge_Template.md
-20260507_Data_Documentation_Template.md
-20260507_Writing_Template.md
-20260507_Paper_Section_Template.md
-20260507_Web_Learning_Template.md
-20260507_Code_Debug_Template.md
-```
-
-说明：即使不单独设置 `Skills` 或 `Code_and_Debug` 目录，也可以保留相关模板，用于把网页学习或代码问题整理进 `Knowledge_Base/` 或 `Data_Documentation/`。如果你不需要这些模板，也可以删除。
-
----
-
-#### 5.3.6 日记、周记和月总结
-
-适用于 `02_Diary/`。
-
-推荐格式：
-
-```text
-YYYYMMDD_Daily.md
-YYYYMMDD_Weekly_Review.md
-YYYYMM_Monthly_Review.md
-```
-
-示例：
-
-```text
-20260507_Daily.md
-20260507_Weekly_Review.md
-202605_Monthly_Review.md
-```
-
-说明：月总结可以使用 `YYYYMM`，因为它对应整个月；如果你希望所有文件都严格 8 位日期，也可以使用当月最后一天或创建日：
-
-```text
-20260531_Monthly_Review.md
-```
-
-如果你只想把日志集中写入 `01_Log/Log.md`，则 `02_Diary/` 可只保存真正偏个人反思的日记，不必每天创建文件。
-
----
-
-#### 5.3.7 临时记录和一次性材料
-
-临时页面同样必须加日期前缀。
-
-推荐格式：
-
-```text
-YYYYMMDD_Topic.md
-```
-
-示例：
-
-```text
-20260507_DOC_Literature_Notes.md
-20260507_GEE_Error_Notes.md
-20260507_GLM_AED_Web_Reading.md
-20260507_Obsidian_Structure_Notes.md
-```
-
-临时页面整理完成后，应将稳定内容迁移到 `Knowledge_Base/`、`Data_Documentation/` 或 `Writing/`，临时页可以保留为过程记录，也可以合并后删除。
-
----
-
-### 5.4 中文标题处理
-
-文件名推荐英文，页面内部标题可以使用中文。推荐写法：
-
-```markdown
----
-title: 湖泊溶解无机碳
-type: knowledge
-created: 2026-05-07
-last_updated: 2026-05-07
----
-
-# 湖泊溶解无机碳（DIC）
-```
-
-对应文件名：
-
-```text
-20260507_DIC.md
-20260507_Lake_DIC.md
-```
-
-如果必须在文件名中保留中文，采用“日期 + 英文关键词 + 简短中文解释”：
-
-```text
-20260507_DIC_湖泊溶解无机碳.md
-20260507_GLM_AED_湖泊水生态模型.md
-```
-
-不推荐：
-
-```text
-关于全球湖泊DOC浓度变化和储量估算的文献总结.md
-我今天学习的GLM-AED模型内容.md
-20260507_关于全球湖泊DOC浓度变化和储量估算的文献总结.md
-```
-
----
-
-### 5.5 版本命名规则
-
-不要用 `final`、`new`、`latest`、`修改版` 表示版本。
-
-不推荐：
-
-```text
-20260507_Lake_DIC_Paper_final.md
-20260507_Lake_DIC_Paper_new.md
-20260507_Lake_DIC_Paper_最终版.md
-```
-
-推荐：
-
-```text
-20260507_Lake_DIC_Paper.md          # 当前主版本
-20260507_Lake_DIC_Paper_v01.md      # 必须保留旧版本时使用
-20260507_Lake_DIC_Paper_v02.md      # 必须保留多个版本时使用
-```
-
-通常情况下，只维护一个主页面，例如 `20260507_Lake_DIC_Paper.md`，版本变化写入页面内部的“修改记录”。
-
-如果某一天需要保存快照，可以使用快照日期：
-
-```text
-20260601_Lake_DIC_Paper_Snapshot.md
-```
-
----
-
-### 5.6 原始材料命名规则
-
-`99_Raw_Data/` 不设子目录，因此原始文件名更需要规范。原始材料不一定都是 Markdown，但也建议尽量加日期，尤其是截图、表格、网页下载文件和临时材料。
-
-推荐格式：
-
-```text
-YYYYMMDD_Source_Topic.ext
-YYYYMMDD_Author_Year_Short_Title.ext
-YYYYMMDD_Dataset_Source_Variable_Year.ext
-```
-
-示例：
-
-```text
-20260507_Yan_2025_Landsat_Lake_DIC.pdf
-20260507_HydroLAKES_v10_attr.csv
-20260507_CMIP6_NCC_SSP1_tas_2015.nc
-20260507_GLM_AED_Screenshot.png
-20260507_DOC_Boxplot_Raw.xlsx
-```
-
-对于已经有标准引用格式的文献 PDF，也可以保留作者年份结构，但推荐仍加日期前缀：
-
-```text
-20260507_Yan_2025_Landsat_Lake_DIC.pdf
-```
-
-不推荐：
-
-```text
-新建文档.pdf
-截图1.png
-data.csv
-最终数据.xlsx
-Yan_2025_Landsat_Lake_DIC.pdf
-```
-
----
-
-### 5.7 Index 中的链接写法
-
-由于所有页面都加日期，`Index.md` 中的链接也应使用完整文件名，避免 Obsidian 找不到页面。
-
-推荐：
-
-```markdown
-- [[20260507_Lake_DOC_Global_Change|Lake DOC 全球变化]]
-- [[20260507_Lake_DIC_Global_Change|Lake DIC 全球变化]]
-- [[20260507_Runoff_Dilution|径流稀释机制]]
-- [[20260507_Evaporation_Concentration|蒸发浓缩机制]]
-```
-
-不推荐：
-
-```markdown
-- [[20260507_Lake_DOC_Global_Change|Lake_DOC_Global_Change]]
-- [[20260507_Runoff_Dilution|Runoff_Dilution]]
-```
-
-说明：用 `|` 设置显示名，可以让页面文件名带日期，但阅读时仍然简洁。
-
----
-
-### 5.8 重命名和合并规则
-
-当发现命名混乱时，按以下规则处理：
-
-1. 所有 Markdown 页面统一补充 `YYYYMMDD_` 日期前缀。
-2. 日期优先使用页面创建日期；如果不知道创建日期，就使用整理日期。
-3. 优先保留被 `Index.md`、项目页和写作页引用最多的文件名主体。
-4. 如果两个页面内容高度重复，合并到命名更规范、主题更清晰的页面。
-5. 重命名前先检查反向链接，避免造成死链。
-6. 重命名后更新 `00_Index/Index.md` 和相关页面链接。
-7. 在 `01_Log/Log.md` 追加一条记录，例如：
-
-```markdown
-## [2026-05-07] rename | Lake_DIC.md → 20260507_Lake_DIC.md | 统一所有页面日期前缀
-```
-
----
-
-### 5.9 最终推荐规则
-
-如果不想每次纠结命名，默认使用下面这套规则：
-
-```text
-知识页：YYYYMMDD_Topic.md
-项目页：YYYYMMDD_Object_Task.md
-数据页：YYYYMMDD_Object_Dataset.md
-写作页：YYYYMMDD_Topic_WritingType.md 或 YYYYMMDD_Topic_Section.md
-模板页：YYYYMMDD_Topic_Template.md
-日记页：YYYYMMDD_Daily.md
-临时页：YYYYMMDD_Topic.md
-原始材料：YYYYMMDD_Source_Topic.ext 或 YYYYMMDD_Author_Year_Short_Title.ext
-```
-
-最重要的是：**所有 Markdown 页面都加日期前缀；文件名表达主题，正文解释细节；后续更新只改页面内部 `last_updated`，不改文件名前缀。**
+新建的知识库 Markdown 页面统一使用 `序号.YYYYMMDD_英文主题名.md`，例如 `10.20261229_Aquatic_Chemistry_Lake_Processes.md`。此规则涵盖知识、项目、数据说明、写作、模板、日记和临时页面。
+
+- **序号**：查看目标文件夹中以数字序号开头的现有文件，取最大序号加 1；不足两位补零，超过两位保留实际位数。序号按目标文件夹分别计算。
+- **日期**：使用创建当天的实际日期，格式为 `YYYYMMDD`；序号后用英文句点 `.`，日期与主题间用下划线 `_`。
+- **主题**：优先使用简洁英文，单词之间用下划线；中文标题写在页面内。避免 `final`、`new` 等不稳定的版本描述。
+- **固定入口例外**：`00_Index/Index.md`、`01_Log/Log.md` 和已有配置、说明文件保留固定名称，不因本规则自动重命名。
+- **已有页面**：保留既有文件名与链接；仅在明确需要整理时通过 Obsidian 重命名并检查链接。不要为执行新建文件规则而批量重命名。
+- **原始材料**：保留有意义的来源和文件扩展名；确需新命名时可使用 `序号.YYYYMMDD_来源_主题.ext`，文献也可保留标准作者年份文件名。
+- **版本**：通常只维护一个主页面；确需快照时，在主题后加 `_v01` 等标识，新建文件仍使用新的序号和创建日期。
+- **链接**：引用实际文件的完整名称，示例 `[[10.20261229_Aquatic_Chemistry_Lake_Processes|湖泊水化学过程]]`；不得凭示例推断或改写现有文件名。
+
+示例：`01.20261229_DOC.md`、`02.20261229_Lake_DIC_Project.md`、`03.20261229_CMIP6_Dataset.md`、`04.20261229_Daily.md`。不同文件夹各自计算序号，示例序号仅供说明。
 
 ---
 
@@ -763,11 +315,11 @@ Yan_2025_Landsat_Lake_DIC.pdf
 ## 00. 快速入口
 
 - [[Log]]
-- [[20260507_Lake_DOC_Global_Change|Lake_DOC_Global_Change]]
-- [[20260507_Lake_DIC_Global_Change|Lake_DIC_Global_Change]]
-- [[20260507_Algal_Bloom_Model|Algal_Bloom_Model]]
-- [[20260507_GLM_AED_Project|GLM_AED_Project]]
-- [[20260507_Paragraph_Bank|Paragraph_Bank]]
+- [[01.20260507_Lake_DOC_Global_Change|Lake_DOC_Global_Change]]
+- [[01.20260507_Lake_DIC_Global_Change|Lake_DIC_Global_Change]]
+- [[01.20260507_Algal_Bloom_Model|Algal_Bloom_Model]]
+- [[01.20260507_GLM_AED_Project|GLM_AED_Project]]
+- [[01.20260507_Paragraph_Bank|Paragraph_Bank]]
 
 ---
 
@@ -775,30 +327,30 @@ Yan_2025_Landsat_Lake_DIC.pdf
 
 ### 湖泊 DOC 全球变化研究
 
-- [[20260507_Lake_DOC_Global_Change|Lake_DOC_Global_Change]]
-- [[20260507_DOC_Dataset|DOC_Dataset]]
-- [[20260507_DOC|DOC]]
-- [[20260507_Lake_Carbon_Cycle|Lake_Carbon_Cycle]]
+- [[01.20260507_Lake_DOC_Global_Change|Lake_DOC_Global_Change]]
+- [[01.20260507_DOC_Dataset|DOC_Dataset]]
+- [[01.20260507_DOC|DOC]]
+- [[01.20260507_Lake_Carbon_Cycle|Lake_Carbon_Cycle]]
 - [[Carbon_Storage]]
 
 ### 湖泊 DIC 全球变化研究
 
-- [[20260507_Lake_DIC_Global_Change|Lake_DIC_Global_Change]]
-- [[20260507_DIC_Dataset|DIC_Dataset]]
-- [[20260507_DIC|DIC]]
-- [[20260507_Lake_Carbon_Cycle|Lake_Carbon_Cycle]]
-- [[20260507_Runoff_Dilution|Runoff_Dilution]]
-- [[20260507_Evaporation_Concentration|Evaporation_Concentration]]
+- [[01.20260507_Lake_DIC_Global_Change|Lake_DIC_Global_Change]]
+- [[01.20260507_DIC_Dataset|DIC_Dataset]]
+- [[01.20260507_DIC|DIC]]
+- [[01.20260507_Lake_Carbon_Cycle|Lake_Carbon_Cycle]]
+- [[01.20260507_Runoff_Dilution|Runoff_Dilution]]
+- [[01.20260507_Evaporation_Concentration|Evaporation_Concentration]]
 
 ### 藻华机器学习模型
 
-- [[20260507_Algal_Bloom_Model|Algal_Bloom_Model]]
+- [[01.20260507_Algal_Bloom_Model|Algal_Bloom_Model]]
 - [[Feature_Distillation]]
-- [[20260507_Remote_Sensing_Dataset|Remote_Sensing_Dataset]]
+- [[01.20260507_Remote_Sensing_Dataset|Remote_Sensing_Dataset]]
 
 ### GLM-AED 水生态预测
 
-- [[20260507_GLM_AED_Project|GLM_AED_Project]]
+- [[01.20260507_GLM_AED_Project|GLM_AED_Project]]
 - [[GLM_AED]]
 - [[Lake_Water_Environment_Report]]
 
@@ -808,14 +360,14 @@ Yan_2025_Landsat_Lake_DIC.pdf
 
 ### 湖泊碳循环
 
-- [[20260507_DOC|DOC]]
-- [[20260507_DIC|DIC]]
-- [[20260507_POC|POC]]
-- [[20260507_Lake_Carbon_Cycle|Lake_Carbon_Cycle]]
+- [[01.20260507_DOC|DOC]]
+- [[01.20260507_DIC|DIC]]
+- [[01.20260507_POC|POC]]
+- [[01.20260507_Lake_Carbon_Cycle|Lake_Carbon_Cycle]]
 - [[Carbon_Storage]]
 - [[Carbon_Flux]]
-- [[20260507_Runoff_Dilution|Runoff_Dilution]]
-- [[20260507_Evaporation_Concentration|Evaporation_Concentration]]
+- [[01.20260507_Runoff_Dilution|Runoff_Dilution]]
+- [[01.20260507_Evaporation_Concentration|Evaporation_Concentration]]
 
 ### 湖泊水质与水生态
 
@@ -848,32 +400,32 @@ Yan_2025_Landsat_Lake_DIC.pdf
 
 ## 08. 数据说明
 
-- [[20260507_HydroLAKES|HydroLAKES]]
-- [[20260507_CMIP6|CMIP6]]
-- [[20260507_DOC_Dataset|DOC_Dataset]]
-- [[20260507_DIC_Dataset|DIC_Dataset]]
-- [[20260507_Remote_Sensing_Dataset|Remote_Sensing_Dataset]]
+- [[01.20260507_HydroLAKES|HydroLAKES]]
+- [[01.20260507_CMIP6|CMIP6]]
+- [[01.20260507_DOC_Dataset|DOC_Dataset]]
+- [[01.20260507_DIC_Dataset|DIC_Dataset]]
+- [[01.20260507_Remote_Sensing_Dataset|Remote_Sensing_Dataset]]
 
 ---
 
 ## 09. 写作
 
-- [[20260507_Lake_DOC_Paper|Lake_DOC_Paper]]
-- [[20260507_Lake_DIC_Paper|Lake_DIC_Paper]]
-- [[20260507_Algal_Bloom_Paper|Algal_Bloom_Paper]]
-- [[20260507_GLM_AED_Project_Proposal|GLM_AED_Project_Proposal]]
-- [[20260507_Introduction|Introduction]]
-- [[20260507_Methods|Methods]]
-- [[20260507_Results|Results]]
-- [[20260507_Discussion|Discussion]]
+- [[01.20260507_Lake_DOC_Paper|Lake_DOC_Paper]]
+- [[01.20260507_Lake_DIC_Paper|Lake_DIC_Paper]]
+- [[01.20260507_Algal_Bloom_Paper|Algal_Bloom_Paper]]
+- [[01.20260507_GLM_AED_Project_Proposal|GLM_AED_Project_Proposal]]
+- [[01.20260507_Introduction|Introduction]]
+- [[01.20260507_Methods|Methods]]
+- [[01.20260507_Results|Results]]
+- [[01.20260507_Discussion|Discussion]]
 
 ---
 
 ## 10. 常用模板
 
 - [[Knowledge_Page_Template]]
-- [[20260507_Project_Template|Project_Template]]
-- [[20260507_Data_Documentation_Template|Data_Documentation_Template]]
+- [[01.20260507_Project_Template|Project_Template]]
+- [[01.20260507_Data_Documentation_Template|Data_Documentation_Template]]
 - [[Writing_Page_Template]]
 - [[Web_Learning_Template]]
 - [[Code_Debug_Template]]
@@ -1324,7 +876,7 @@ GEE_error_screenshot.png
 示例：
 
 ```markdown
-降水和径流可能通过稀释作用降低水体 DIC 浓度，这一机制与 [[20260507_Runoff_Dilution|Runoff_Dilution]] 相关，并可用于支撑 [[20260507_Lake_DIC_Paper|Lake_DIC_Paper]] 的讨论部分。
+降水和径流可能通过稀释作用降低水体 DIC 浓度，这一机制与 [[01.20260507_Runoff_Dilution|Runoff_Dilution]] 相关，并可用于支撑 [[01.20260507_Lake_DIC_Paper|Lake_DIC_Paper]] 的讨论部分。
 ```
 
 ---
