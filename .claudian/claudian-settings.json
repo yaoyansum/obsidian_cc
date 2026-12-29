@@ -172,7 +172,10 @@
     }
   },
   "settingsProvider": "claude",
-  "lastSelectedChatModel": null,
+  "lastSelectedChatModel": {
+    "providerId": "claude",
+    "model": "haiku"
+  },
   "inlineEditModel": null,
   "savedProviderModel": {
     "claude": "haiku"

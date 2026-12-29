@@ -1,7 +1,7 @@
 ---
 title: 科研工作首页
 type: index
-last_updated: 2026-12-28
+last_updated: 2026-12-29
 ---
 
 # Index
@@ -42,6 +42,7 @@ last_updated: 2026-12-28
 
 **碳库与变化机制**
 
+- [[04_Knowledge_Base/Lake_Carbon/20261229_Aquatic_Chemistry_Carbonate_System.md|碳酸盐体系：碱度、pH 与 DIC]]：形态分配、开闭体系与 CO₂ 分压估算。
 - [[04_Knowledge_Base/Lake_Carbon/01.20260504.湖泊DIC研究总结.md|DIC：研究进展与方法]]
 - [[04_Knowledge_Base/Lake_Carbon/02.20260429.湖泊溶解有机碳（DOC）研究综述.md|DOC：概念与研究综述]]
 - [[04_Knowledge_Base/Lake_Carbon/05.20260527.global_lake_doc_review.md|DOC：全球湖泊研究综述]]
@@ -164,6 +165,7 @@ last_updated: 2026-12-28
 
 ### 修改记录
 
+- 2026-12-29：新增湖泊碳酸盐体系（碱度、pH 与 DIC）入口。
 - 2026-12-28：按“科研工作首页”重构；移除或替换 38 个无法解析的旧链接目标，补充已有重要笔记，区分正文、空白页与数据说明框架，保留原有未完成任务；未移动或重命名文件。
 - 2026-05-08：重构 Index.md，使其与当时文件结构一致。
 - 2026-05-07：创建初始索引。
